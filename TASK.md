@@ -64,45 +64,45 @@
 
 ### Website
 
-- [ ] Website settings page.
-- [ ] Menu resource.
-- [ ] Homepage section manager.
-- [ ] Homepage slide resource.
+- [x] Website settings page.
+- [x] Menu resource.
+- [x] Homepage section manager.
+- [x] Homepage slide resource.
 
 ### Institutions
 
-- [ ] Institution resource.
-- [ ] Social link management.
-- [ ] Statistics fields.
-- [ ] Facilities/program management if required.
+- [x] Institution resource.
+- [x] Social link management.
+- [x] Statistics fields.
+- [x] Facilities/program management if required.
 
 ### Content
 
-- [ ] Category resource.
-- [ ] Tag resource.
-- [ ] Post resource.
-- [ ] Rich text editor.
-- [ ] Draft/published/scheduled workflow.
-- [ ] SEO fields.
+- [x] Category resource.
+- [x] Tag resource.
+- [x] Post resource.
+- [x] Rich text editor.
+- [x] Draft/published/scheduled workflow.
+- [x] SEO fields.
 
 ### Media
 
-- [ ] Gallery album resource.
-- [ ] Gallery photo management.
-- [ ] Document resource.
+- [x] Gallery album resource.
+- [x] Gallery photo management.
+- [x] Document resource.
 
 ### Admissions
 
-- [ ] Admission program resource.
-- [ ] Requirements repeater/resource.
-- [ ] Steps repeater/resource.
-- [ ] Fees management.
-- [ ] FAQ management.
+- [x] Admission program resource.
+- [x] Requirements repeater/resource.
+- [x] Steps repeater/resource.
+- [x] Fees management.
+- [x] FAQ management.
 
 ### Academic
 
-- [ ] Academic calendar resource.
-- [ ] Event resource.
+- [x] Academic calendar resource.
+- [x] Event resource.
 
 **Done when:** administrators can operate the site without database access.
 
