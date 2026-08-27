@@ -22,6 +22,7 @@ return new class extends Migration
             $table->string('file_name');
             $table->string('mime_type');
             $table->unsignedBigInteger('file_size')->default(0);
+            $table->unsignedBigInteger('download_count')->default(0);
             $table->string('version')->default('1.0');
             $table->timestamp('published_at')->nullable()->index();
             $table->boolean('is_public')->default(true)->index();

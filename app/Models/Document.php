@@ -21,6 +21,7 @@ class Document extends Model
         'file_name',
         'mime_type',
         'file_size',
+        'download_count',
         'version',
         'published_at',
         'is_public',
@@ -32,6 +33,7 @@ class Document extends Model
         return [
             'is_public' => 'boolean',
             'file_size' => 'integer',
+            'download_count' => 'integer',
             'sort_order' => 'integer',
             'published_at' => 'datetime',
         ];

@@ -5,9 +5,11 @@ namespace App\Filament\Resources\HomepageSections;
 use App\Filament\Resources\HomepageSections\Pages\EditHomepageSection;
 use App\Filament\Resources\HomepageSections\Pages\ListHomepageSections;
 use App\Models\HomepageSection;
+use App\Services\HomepageSectionRegistry;
 use BackedEnum;
 use Filament\Actions\EditAction;
 use Filament\Forms\Components\KeyValue;
+use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
 use Filament\Resources\Resource;
@@ -36,32 +38,39 @@ class HomepageSectionResource extends Resource
 
     public static function form(Schema $schema): Schema
     {
+        $registeredTypes = collect(HomepageSectionRegistry::getRegisteredTypes())
+            ->mapWithKeys(fn ($item, $key) => [$key => $item['name'] . ' (' . $item['description'] . ')'])
+            ->toArray();
+
         return $schema
             ->components([
-                Section::make('Konfigurasi Bagian Beranda')
+                Section::make('Informasi Seksi Beranda')
                     ->schema([
                         TextInput::make('key')
-                            ->label('Key Seksi')
-                            ->disabled()
-                            ->required(),
+                            ->label('Identifier Key')
+                            ->required()
+                            ->maxLength(255),
                         TextInput::make('title')
                             ->label('Judul Seksi')
                             ->required()
                             ->maxLength(255),
-                        TextInput::make('type')
-                            ->label('Tipe Komponen')
-                            ->disabled(),
+                        Select::make('type')
+                            ->label('Tipe Komponen Terdaftar')
+                            ->options($registeredTypes)
+                            ->required(),
                         Toggle::make('is_enabled')
-                            ->label('Tampilkan Seksi di Beranda')
+                            ->label('Aktifkan & Tampilkan di Beranda')
                             ->default(true),
                         TextInput::make('sort_order')
-                            ->label('Urutan Tampilan')
+                            ->label('Nomor Urutan Tampilan (1, 2, 3...)')
                             ->numeric()
+                            ->default(0)
                             ->required(),
                         KeyValue::make('config')
-                            ->label('Parameter Konfigurasi Tambahan')
-                            ->keyLabel('Parameter')
-                            ->valueLabel('Nilai'),
+                            ->label('Parameter Konfigurasi Seksi (JSON)')
+                            ->keyLabel('Kunci Parameter')
+                            ->valueLabel('Nilai Parameter')
+                            ->helperText('Contoh: kicker, title, description, limit, cta_text, cta_url'),
                     ]),
             ]);
     }
@@ -74,14 +83,17 @@ class HomepageSectionResource extends Resource
                     ->label('Urutan')
                     ->sortable(),
                 TextColumn::make('title')
-                    ->label('Nama Bagian / Seksi')
+                    ->label('Nama Seksi Beranda')
                     ->searchable()
                     ->sortable(),
                 TextColumn::make('key')
                     ->label('Identifier Key')
-                    ->badge(),
+                    ->badge()
+                    ->color('primary'),
                 TextColumn::make('type')
-                    ->label('Tipe Tampilan'),
+                    ->label('Tipe Komponen')
+                    ->badge()
+                    ->color('info'),
                 IconColumn::make('is_enabled')
                     ->label('Status Aktif')
                     ->boolean(),

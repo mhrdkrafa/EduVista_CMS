@@ -108,31 +108,31 @@
 
 ## Phase 5 — Public Website
 
-- [ ] Homepage.
-- [ ] About page.
-- [ ] Institution listing.
-- [ ] Institution detail.
-- [ ] News listing/detail.
-- [ ] Article listing/detail.
-- [ ] Announcement listing/detail.
-- [ ] Event listing/detail.
-- [ ] Gallery listing/detail.
-- [ ] Document listing.
-- [ ] Admission listing/detail.
-- [ ] Academic calendar.
-- [ ] Contact page.
+- [x] Homepage.
+- [x] About page.
+- [x] Institution listing.
+- [x] Institution detail.
+- [x] News listing/detail.
+- [x] Article listing/detail.
+- [x] Announcement listing/detail.
+- [x] Event listing/detail.
+- [x] Gallery listing/detail.
+- [x] Document listing.
+- [x] Admission listing/detail.
+- [x] Academic calendar.
+- [x] Contact page.
 
 **Done when:** every MVP route renders real CMS data.
 
 ## Phase 6 — Homepage Builder
 
-- [ ] Create section registry.
-- [ ] Implement enabled/disabled state.
-- [ ] Implement section ordering.
-- [ ] Implement configurable section data.
-- [ ] Implement featured content selection.
-- [ ] Add safe fallback for missing sections.
-- [ ] Test homepage with multiple configurations.
+- [x] Create section registry.
+- [x] Implement enabled/disabled state.
+- [x] Implement section ordering.
+- [x] Implement configurable section data.
+- [x] Implement featured content selection.
+- [x] Add safe fallback for missing sections.
+- [x] Test homepage with multiple configurations.
 
 **Done when:** homepage composition can be changed from Filament without editing Blade.
 
