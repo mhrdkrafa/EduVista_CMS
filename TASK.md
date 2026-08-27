@@ -52,11 +52,11 @@
 
 ## Phase 3 — Authorization
 
-- [ ] Define roles.
-- [ ] Define permissions.
-- [ ] Add policies.
-- [ ] Restrict Filament resources.
-- [ ] Test each role's access.
+- [x] Define roles.
+- [x] Define permissions.
+- [x] Add policies.
+- [x] Restrict Filament resources.
+- [x] Test each role's access.
 
 **Done when:** unauthorized users cannot access protected resources or actions.
 

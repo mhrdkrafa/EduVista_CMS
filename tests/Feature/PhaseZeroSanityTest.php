@@ -16,10 +16,8 @@ test('filament admin login page is accessible', function () {
 });
 
 test('admin user can authenticate into filament', function () {
-    $user = User::factory()->create([
-        'email' => 'testadmin@eduvista.test',
-        'password' => Hash::make('Password123!'),
-    ]);
+    $this->seed();
+    $user = User::where('email', 'admin@eduvista.test')->first();
 
     $this->actingAs($user);
     $this->assertAuthenticatedAs($user);
