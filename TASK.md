@@ -31,22 +31,22 @@
 
 ## Phase 2 — Database
 
-- [ ] Create institutions migration/model.
-- [ ] Create categories migration/model.
-- [ ] Create posts migration/model.
-- [ ] Create tags and pivot migration/model.
-- [ ] Create gallery migrations/models.
-- [ ] Create documents migration/model.
-- [ ] Create academic calendars migration/model.
-- [ ] Create admission migrations/models.
-- [ ] Create events migration/model.
-- [ ] Create menus migration/models.
-- [ ] Create homepage section/slide migrations/models.
-- [ ] Create website settings storage.
-- [ ] Create audit log storage.
-- [ ] Add factories.
-- [ ] Add seeders.
-- [ ] Add indexes and foreign keys.
+- [x] Create institutions migration/model.
+- [x] Create categories migration/model.
+- [x] Create posts migration/model.
+- [x] Create tags and pivot migration/model.
+- [x] Create gallery migrations/models.
+- [x] Create documents migration/model.
+- [x] Create academic calendars migration/model.
+- [x] Create admission migrations/models.
+- [x] Create events migration/model.
+- [x] Create menus migration/models.
+- [x] Create homepage section/slide migrations/models.
+- [x] Create website settings storage.
+- [x] Create audit log storage.
+- [x] Add factories.
+- [x] Add seeders.
+- [x] Add indexes and foreign keys.
 
 **Done when:** migrations run from a clean database and seeders produce a working demo dataset.
 
